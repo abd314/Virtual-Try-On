@@ -1,20 +1,20 @@
-# 👕 Virtual Try-On System with AI
+# Virtual Try-On System with AI
 
 
-A cutting-edge **AI-powered virtual fitting room** that lets users try on new clothes using text prompts. This system combines **object detection**, **instance segmentation**, and **diffusion-based inpainting** to realistically overlay clothing onto user-uploaded images.
+An **AI-powered virtual fitting room** that lets users try on new clothes using text prompts. This system combines **object detection**, **instance segmentation**, and **diffusion-based inpainting** to realistically overlay clothing onto user-uploaded images.
 
 Perfect for fashion tech demos, e-commerce applications, and AI research!
 
 ---
 
-## 🎯 Features
+## Features
 
-- ✅ **Upload your photo** – Full-body image support
-- ✅ **Select region**: Upper body (shirt, jacket) or Lower body (pants, skirt)
-- ✅ **Text-to-clothing**: Describe any outfit (e.g., *"a blue denim jacket"*)
-- ✅ **Automatic detection & segmentation** using YOLO + SAM 2.1
-- ✅ **High-quality inpainting** via Segmind's API
-- ✅ **Gradio UI** – Interactive and easy-to-use web interface
+-  **Upload your photo** – Full-body image support
+-  **Select region**: Upper body (shirt, jacket) or Lower body (pants, skirt)
+-  **Text-to-clothing**: Describe any outfit (e.g., *"a blue denim jacket"*)
+-  **Automatic detection & segmentation** using YOLO + SAM 2.1
+-  **High-quality inpainting** via Segmind's API
+-  **Gradio UI** – Interactive and easy-to-use web interface
 
 ---
 
@@ -123,7 +123,7 @@ Open the local URL (usually `http://127.0.0.1:7860`) in your browser.
 | **Segmentation** | [`sam2.1_b.pt`](https://docs.ultralytics.com/models/sam-2/) (Segment Anything Model 2.1) |
 | **Inpainting** | ` Inpaint` via [Segmind API](https://www.segmind.com/models/flux-kontext-dev) |
 
-> ✅ All models are automatically downloaded on first run.
+>  All models are automatically downloaded on first run.
 
 ---
 
@@ -140,7 +140,7 @@ Try these in the text box:
 
 ---
 
-## 📸 Sample Output
+## Sample Output
 
 ![Virtual Try-On Demo](assets/demo.png)
 

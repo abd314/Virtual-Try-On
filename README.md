@@ -1,9 +1,7 @@
 # Virtual Try-On System with AI
 
 
-An **AI-powered virtual fitting room** that lets users try on new clothes using text prompts. This system combines **object detection**, **instance segmentation**, and **diffusion-based inpainting** to realistically overlay clothing onto user-uploaded images.
-
-Perfect for fashion tech demos, e-commerce applications, and AI research!
+An ** virtual fitting room** that lets users try on new clothes using text prompts. This system combines **object detection**, **instance segmentation**, and **diffusion-based inpainting** to realistically overlay clothing onto user-uploaded images.
 
 ---
 
@@ -15,15 +13,6 @@ Perfect for fashion tech demos, e-commerce applications, and AI research!
 -  **Automatic detection & segmentation** using YOLO + SAM 2.1
 -  **High-quality inpainting** via Segmind's API
 -  **Gradio UI** – Interactive and easy-to-use web interface
-
----
-
-## 🔧 How It Works
-
-1. **Detection**: [YOLO model](https://huggingface.co/kesimeg/yolov8n-clothing-detection/blob/main/best.pt) detects clothing items in the uploaded image.   
-3. **Segmentation**: [SAM 2.1](https://docs.ultralytics.com/models/sam-2/) segments the selected clothing region using bounding box prompts.
-4. **Inpainting**: [Segmind API](https://segmind.com) generates realistic clothing based on your text prompt.
-5. **Output**: View the final try-on result alongside the original image and segmentation mask.
 
 ---
 

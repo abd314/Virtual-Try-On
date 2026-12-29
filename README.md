@@ -16,7 +16,7 @@ An ** virtual fitting room** that lets users try on new clothes using text promp
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 
 ```
@@ -33,7 +33,7 @@ virtual-tryon/
 ---
 
 
-## 💻 Run Locally (VS Code / Local Machine)
+## Run Locally (VS Code / Local Machine)
 
 ### 1. Clone the Repository
 
@@ -59,7 +59,7 @@ pip install -r requirements.txt
 ```
 
 
-> 📌 Requires Python 3.10+ for full compatibility with PyTorch and Ultralytics.
+>  Requires Python 3.10+ for full compatibility with PyTorch and Ultralytics.
 
 ### 4. Get Your API Keys
 
@@ -87,7 +87,7 @@ SEG_API_KEY=your_segmind_api_key_here
 
 
 
-> 🔐 Never commit this file! It's already in `.gitignore`.
+>  Never commit this file! It's already in `.gitignore`.
 
 ### 6. Run the App
 
@@ -104,7 +104,7 @@ Open the local URL (usually `http://127.0.0.1:7860`) in your browser.
 
 ---
 
-## 🛠️ Model Details
+##  Model Details
 
 | Component | Model Used |
 |---------|------------|
@@ -116,7 +116,7 @@ Open the local URL (usually `http://127.0.0.1:7860`) in your browser.
 
 ---
 
-## 🧪 Example Prompts
+##  Example Prompts
 
 Try these in the text box:
 
@@ -125,7 +125,7 @@ Try these in the text box:
 - `"Blue denim jeans with ripped knees"`
 - `"A flowing white summer dress"`
 
-💡 **Tip**: Be specific about color, texture, and style for best results.
+ **Tip**: Be specific about color, texture, and style for best results.
 
 ---
 
